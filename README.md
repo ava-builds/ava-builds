@@ -12,15 +12,18 @@
 
 <br>
 
-Most AI is built from the model outward. I like to start from the person: how they speak, move, type, and feel, and then build the model and the interface around that.  
-I'm working toward **machine learning grounded in real human behavior**, with a strong math base underneath.
+<p align="justify">
+Most AI is built from the model outward. I like to start from the person: how they speak, move, type, and feel, and then build the model and the interface around that. I'm working toward <b>machine learning grounded in real human behavior</b>, with a strong math base underneath.
+</p>
 
 <br>
 
 ## Now building
 
-**Typing Korean on the Move** · *research project, in progress*  
-Does walking hurt Korean smartphone typing more for non-native speakers? A user study with phone accelerometer data, where I write the walking-vs-sitting classifier **from scratch in NumPy** instead of calling a library.
+<p align="justify">
+<b>Typing Korean on the Move</b> · <i>research project, in progress</i><br>
+Does walking hurt Korean smartphone typing more for non-native speakers? A user study with phone accelerometer data, where I write the walking-vs-sitting classifier <b>from scratch in NumPy</b> instead of calling a library.
+</p>
 
 | Step | Math underneath |
 |---|---|
