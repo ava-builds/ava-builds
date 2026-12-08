@@ -6,7 +6,7 @@
 
 <a href="https://ava-builds.github.io"><img src="https://img.shields.io/badge/Portfolio-1F2328?style=flat-square&logo=githubpages&logoColor=white" /></a>
 <a href="https://www.linkedin.com/in/aye-thadar-soe-2b5b0040b"><img src="https://img.shields.io/badge/LinkedIn-1F2328?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<img src="https://img.shields.io/badge/EN%20·%20한국어%20·%20မြန်မာ-1F2328?style=flat-square" />
+<img src="https://img.shields.io/badge/EN%20·%20한국어%20·%20Myanmar-1F2328?style=flat-square" />
 
 </div>
 
